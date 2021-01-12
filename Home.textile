@@ -1,8 +1,8 @@
 ##  Didacticiel  Version 0.10 **`* > 
 ***
 ***
-comment utiliser l'aplication
-# . telecharger l'application1. 
+Comment utiliser l'application
+# Télécharger l'application 
 # installer python 
 # lancer la commande 
 `**Python openfile.py**`
